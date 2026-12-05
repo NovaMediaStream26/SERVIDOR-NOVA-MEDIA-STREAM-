@@ -2,10 +2,6 @@
 
 # --- SECCIÓN: AGENDA ---
 
-#EXTINF:-1 group-title="AGENDA", UNIVERSITARIO VS SPORT HUANCAYO 19:30 PM
-http://190.108.83.69:8000/play/a083/index.m3u8
-#EXTINF:-1 group-title="AGENDA", BOX: DANIEL GARRIDO GARCIA VS JOSE GARCIA RODRIGUEZ 8PM
-http://38.134.250.110:8000/play/a00r/index.m3u8
 #EXTINF:-1 group-title="AGENDA", F1: GP ABU DHABI PRACTICA LIBRE 3 04:30 AM
 http:\\38.190.100.202:8000\play\a06n\index.m3u8
 #EXTINF:-1 group-title="AGENDA", F1: GP ABU DHABI PRACTICA LIBRE 3 OPCION 2
@@ -1788,6 +1784,8 @@ https://github.com/ultrastvcr/mis-peliculas/releases/download/JingleJangleUnviaj
 https://github.com/ultrastvcr/mis-peliculas/releases/download/noellev1.0/NOELLE.mp4
 #EXTINF:-1 group-title="PELICULAS",CRONICAS DE NAVIDAD (2018)
 https://github.com/ultrastvcr/mis-peliculas/releases/download/cronicasdenavidadv1.0/CRONICAS.DE.NAVIDAD.mp4
+#EXTINF:-1 group-title="PELICULAS",CRONICAS DE NAVIDAD 2 (2020)
+https://github.com/ultrastvcr/mis-peliculas/releases/download/cronicasdenavidad2v1.0/CRONICAS.DE.NAVIDAD.2.mp4
 
 # --- SECCIÓN: BIBLIOTECA DEPORTIVA ---
 
