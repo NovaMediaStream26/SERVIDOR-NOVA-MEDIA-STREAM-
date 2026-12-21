@@ -54,7 +54,7 @@ http://zonacero.lat:8080/live/laura/12345678/519920.m3u8
 # --- SECCIÓN: MÉXICO ---
 
 #EXTINF:-1 group-title="MÉXICO", C4 EN ALERTA
-https://stream.ads.ottera.tv/cl/261123dc266ea5mkas73c3q550/640x360_1126400_3_f.m3u8
+https://stream.ads.ottera.tv/cl/261221dcklk823gdas73do58ng/960x540_1927200_1_f.m3u8
 #EXTINF:-1 group-title="MÉXICO", 8NTV
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 #EXTINF:-1 group-title="MÉXICO", ADN40
@@ -144,7 +144,7 @@ https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
 #EXTINF:-1 group-title="MÉXICO", SIZART CANAL 24
 https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
 #EXTINF:-1 group-title="MÉXICO", SUPER CHANNEL 12
-https://live.teve.pro/live/channel12/main_stream.m3u8
+https://live.teve.pro/live/channel12/index.m3u8
 #EXTINF:-1 group-title="MÉXICO", TELEFORMULA
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 group-title="MÉXICO", TELEMAX
@@ -164,11 +164,11 @@ https://tvenvivo.buap.mx/livestream/stream/index.m3u8
 #EXTINF:-1 group-title="MÉXICO", TV CUATRO 4.1
 https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
 #EXTINF:-1 group-title="MÉXICO", TV CUATRO 4.2
-https://5ca3e84a76d30.streamlock.net/tv42gto/videotv42gto/chunklist_w1985239743_tkd293emF0b2tlbmVuZHRpbWU9MTc5NTUzODIxMyZ3b3d6YXRva2VuaGFzaD1jc05BOWt0M05yems0UjI0MTkxaktNYWo2dWhoQXF2Z2lBRndZYjlndDBVPQ==.m3u8
+https://5ca3e84a76d30.streamlock.net/tv42gto/videotv42gto/chunklist_w542757605_tkd293emF0b2tlbmVuZHRpbWU9MTc5Nzk1OTQ5OSZ3b3d6YXRva2VuaGFzaD1wN0JJbDFLbE1DVHVFa05Cd010ZWpzYUtzNHNFTTZ2MmFfOXF4cy0xR1c0PQ==.m3u8
 #EXTINF:-1 group-title="MÉXICO", TV CUATRO 4.3
-https://5ca3e84a76d30.streamlock.net/tv43gto/smil:tv43gto.smil/chunklist_w756553900_b1628000_sleng_tkd293emF0b2tlbmVuZHRpbWU9MTc5NTUzODkwOSZ3b3d6YXRva2VuaGFzaD1CalEzdkc5MjRRRGRJV24yR0xNY3VjVXdrSFRUbFBibzRrdWlEX2VfTjhZPQ==.m3u8
+https://5ca3e84a76d30.streamlock.net/tv43gto/smil:tv43gto.smil/chunklist_w1629663025_b3128000_sleng_tkd293emF0b2tlbmVuZHRpbWU9MTc5Nzk1OTU5NiZ3b3d6YXRva2VuaGFzaD0xV1c4V0U1Q3NtdklXblM3RXZuTUxGWldhSmV5WHcwUXVkUGRHVUZCc3ZBPQ==.m3u8
 #EXTINF:-1 group-title="MÉXICO", TV CUATRO 4.4
-https://5ca3e84a76d30.streamlock.net/tv44gto/smil:tv44gto.smil/chunklist_w1478597965_b928000_sleng_tkd293emF0b2tlbmVuZHRpbWU9MTc5NTUzOTA2MyZ3b3d6YXRva2VuaGFzaD1KVlVPOV9RRFRCRWxpd1Y2SHBqNGlFT0JEOE5FWlR4MGF1eFhXdDcyT0ZnPQ==.m3u8
+https://5ca3e84a76d30.streamlock.net/tv44gto/smil:tv44gto.smil/chunklist_w2067668085_b928000_sleng_tkd293emF0b2tlbmVuZHRpbWU9MTc5Nzk1OTY2NSZ3b3d6YXRva2VuaGFzaD0zQWVpWXNjdEFxbnBjYXlPYUNRTU9FRG5LaGtnUmRoM194OFZ4VC13ZHJ3PQ==.m3u8
 #EXTINF:-1 group-title="MÉXICO", TV LOBO DURANGO
 https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8
 #EXTINF:-1 group-title="MÉXICO", TV MAR LA PAZ
@@ -228,7 +228,7 @@ https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8
 #EXTINF:-1 group-title="MÉXICO", CANAL 5
 http:\\45.228.234.62:8000\play\a05x\index.m3u8
 #EXTINF:-1 group-title="MÉXICO", AZTECA CLIC!
-http://181.66.249.246:8000/play/a0dl/index.m3u8
+http://190.121.140.222:8081/AZTECA-CLIC/index.m3u8
 #EXTINF:-1 group-title="MÉXICO", IMAGEN TELEVISIÓN
 http://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 #EXTINF:-1 group-title="MÉXICO", TLNOVELAS 
@@ -482,15 +482,15 @@ http://38.134.250.110:8000/play/a010/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", DW CHANNEL
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", E! CHANNEL
-http://45.134.141.161:2200/ARG/E_Entertainment/index.m3u8
+http://45.228.234.62:8000/play/a051/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", ECUAVISA
 https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", TC TELEVISION
-http://45.224.97.181:9999/TC/index.m3u8
+http://186.33.57.100:8000/play/a2bn/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", TELEAMAZONA
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", LATINA TV
-http://38.210.3.64:8090/play/a0c0/index.m3u8
+http://190.93.224.42/LATINA/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", LATINA CLASICOS
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", LATINA NOTICIAS
@@ -506,9 +506,9 @@ https://rt-esp.rttv.com/live/rtesp/playlist_800Kb.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", TLC
 http:\\186.33.0.57:8000\play\a03z\index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", TELEFE
-http:\\181.78.71.4:9003\play\a0ab\index.m3u8
+http:\\147.75.122.125:8000\play\a022\index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", A24
-http:\\138.59.227.20:8000\play\a05u\index.m3u8
+http://181.209.38.115:8000/play/a002/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", UNIVISION
 http://186.33.0.57:8000/play/a05v/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", WILLAX TV
@@ -562,13 +562,13 @@ https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", CANAL 13 KIDS
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", CHILEVISION
-http://190.90.154.112:8000/play/a00l/index.m3u8
+http://152.231.29.139:8000/play/a09q/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", MEGA CHILE
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="INTERNACIONALES", MEGA 2 CHILE
 http://15.204.246.24:8080/Mega2HD/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", TVN CHILE
-http://138.121.15.230:9002/TVN/index.m3u8
+http://181.174.228.40:8000/play/a0me/index.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", T13 CHILE
 https://redirector.dps.live/hls/t13/playlist.m3u8
 #EXTINF:-1 group-title="INTERNACIONALES", UCV TV
@@ -603,9 +603,9 @@ https:\\stream1.bitred.cl\ntn24\index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", AXN
 http://45.166.93.156:9999/play/a0h0/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", TELEMUNDO 
-http://190.108.91.206:9050/play/a089/index.m3u8
+https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", TNT
-http://45.228.234.62:8000/play/a02l/index.m3u8
+http://152.231.29.139:8000/play/a0dc/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", TNT SERIE
 http://186.33.0.57:8000/play/a01a/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", ANIMAL PLANET
@@ -613,7 +613,7 @@ http://179.60.224.196:8000/play/a0el/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", DISCOVERY ID
 http://190.108.91.206:9050/play/a04d/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", DISCOVERY CHANNEL
-http://181.78.197.59:8000/play/a086/index.m3u8
+http://209.14.108.65:8000/play/a08w/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", DISCOVERY H&H
 http://45.166.93.156:9999/play/a0f7/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", DISCOVERY SCIENCE
@@ -641,15 +641,15 @@ http://187.245.231.226:8000/play/a0od/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", CINEMAX
 http://187.245.231.226:8000/play/a0uf/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", RUNTIME CINE HORROR
-https://stream.ads.ottera.tv/cl/261123dc28u5kqohac73adtntg/1280x720_3071200_0_f.m3u8
+https://amg02724-amg02724c2-runtime-latam-2586.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg02724-somosfast-cinedehorror-runtimelatam/cb543d167d6c648b9bd43e66d1ef44a1f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac735bdb80148b61299bce8c37683f03409a5e5afba358b1ebb25c17d039f3e24955c37b43b29f43c8821da6d18052cd5ed727f9459dc1f5dad516d4d59b40936be530194a1d7e968e6a96c749c4b9f00869c61b42251a5bf2d1f0942f6cdc0e293ffcf6cfcd279553cbd821d06465bd51c81ed731d96fa90df6e01af8fae88e164360fdc10c677ef6bfd5e0933423ad59f5a3e4d80115f391266d49dd64d527712ffa9fde15f6d27f999b2c9fbd6511398fc40bcbddfab4e6be89458b368ae9c0d86c1200335f42b154accc398069c52efc8753004c5d48a8ad50c6add04a7f371cd1ce0d82535392f3bfaef3427bc669105fa847dc580e6385744f74f722f49f733ddc7f44d57b6db50875b343fab93efce88eb65175e6889d3b951decba04c6f30cbd52305014b6e1384d404d70a28d0c6c6123b62f88d0c2e0790705e0c8c3ffcd564a625374401985b88c1aff89c4390f64a23947302e547de307d967cb05471411d90cdca81c7780141e23e7aa3a2f3106fffa94b1abf7e961985a89a5975a23364d11de59647634a5dcef50ed4a3b14140cd8592a12e8561413bac487b1c8da1aa4f671b90772066ad3f114587b3419075bb5be468d2b88f50eba93cb55c29de6782cb719932d31bdf5f149a29aebac4b0a86a3541c589ad22cc00145ad71c02a8ade75cc82686c6854a89279ef2e9d788d9df3e03e9b38a8420272eb0ac3f6819df7169b630c28495e275a056b5a360d01bdc8dc6701018cf647b41a8eb924582d4e65f4d990a27962694ae2546c03de2ad481c68ebfc300118549e174dd650ea75b0c142cad52e5aebde9f38b63554f8cf8fb0cf396818fc8d9dd353e255870ca9111052c9811f98251b5f65d64b9ddc2a5fb7e8779e702be869d27f073f598eb40fdc6ddb6d05f2373761bbccdfef1119b9b0f46b074920d0e108e85e9f12aaa8fe54928a40daed5475daf387f4fc0e4ae579f65ebb04b5f8ded5e50db703dd6f3bf774cba438914722ca183d11478a5a5289c429c99f2753caf000ceb4a5b21e13ccd8eb16d60f6af516775e8180c987894c2ba0d09204ef3e2a2efb46afa85e17fd0453ca73f6b1d193a42111f/102/1920x1080_4300000/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", RUNTIME CINE ESPANTO
-https://stream.ads.ottera.tv/cl/261123dc29033sv41s73d6t8e0/1280x720_3071200_0_f.m3u8
+https://stream.ads.ottera.tv/cl/261221dckna2jii5fs73b7309g/1280x720_3071200_0_f.m3u8?i=728_6126
 #EXTINF:-1 group-title="TV PREMIUM", RUNTIME SANGRE FRIA
-https://stream.ads.ottera.tv/cl/261123dc2910lmp3nc73cvucp0/1920x1080_4787200_4_f.m3u8
+https://stream.ads.ottera.tv/cl/261221dcknb33ii5fs73b73i00/1920x1080_4787200_4_f.m3u8?i=728_6130
 #EXTINF:-1 group-title="TV PREMIUM", NITRO
 https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", RUNTIME FAMILIA
-https://stream.ads.ottera.tv/cl/261123dc292ce6o0cc738a9ghg/1280x720_3071200_0_f.m3u8
+https://stream.ads.ottera.tv/cl/261221dcknbutf6qpc738dgbg0/1280x720_3071200_0_f.m3u8?i=728_6118
 #EXTINF:-1 group-title="TV PREMIUM", AUTENTIC TRAVEL
 https:\\cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com\v1\master\44f73ba4d03e9607dcd9bebdcb8494d86964f1d8\RlaxxTV-eu_AutenticTravel\playlist.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", BEACH TV FLORIDA Y ALABAMA
@@ -699,7 +699,7 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", SONY CHANNEL
 http://186.33.0.57:8000/play/a046/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", SPACE
-http://181.78.197.59:8000/play/a09e/index.m3u8
+http://181.209.38.115:8000/play/a031/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", STAR CHANNEL
 http://187.245.231.226:8000/play/a0oa/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", STUDIO UNIVERSAL
@@ -711,15 +711,15 @@ http://186.33.0.57:8000/play/a04h/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", UNIVERSAL TV
 http://181.209.38.115:8000/play/a01e/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", HBO
-http://181.78.197.59:8000/play/a07d/index.m3u8
+http://181.209.38.115:8000/play/a022/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", HBO 2
-http://181.78.197.59:8000/play/a07e/index.m3u8
+http://181.209.38.115:8000/play/a01k/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", HBO FAMILY
-http://181.78.197.59:8000/play/a07g/index.m3u8
+http://181.209.38.115:8000/play/a03d/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", HBO +
-http://181.78.197.59:8000/play/a07f/index.m3u8
+http://181.209.38.115:8000/play/a01v/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", HBO XTREME
-http://181.78.197.59:8000/play/a07h/index.m3u8
+http://181.209.38.115:8000/play/a01i/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", TNT NOVELAS
 http://187.245.231.226:8000/play/a0rv/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", UNIVERSAL COMEDY
@@ -747,7 +747,7 @@ http://187.245.231.226:8000/play/a0lx/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", DHE
 http://187.245.231.226:8000/play/a0qb/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", BANDAMAX
-http://45.228.234.62:8000/play/a02t/index.m3u8
+http://200.115.120.1:8000/play/ca84/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", CINE LATINO
 http://187.245.231.226:8000/play/a0ue/index.m3u8
 #EXTINF:-1 group-title="TV PREMIUM", FILM & ARTS
@@ -784,7 +784,7 @@ http://179.60.224.196:8000/play/a0ef/index.m3u8
 #EXTINF:-1 group-title="INFANTILES", BABY FIRST
 http://186.33.0.57:8000/play/a02s/index.m3u8
 #EXTINF:-1 group-title="INFANTILES", NICK JR
-http://45.134.141.161:2200/ARG/Nick_Jr/index.m3u8
+http://181.209.38.115:8000/play/a02c/index.m3u8
 #EXTINF:-1 group-title="INFANTILES", ENERGEEK
 https://cl-2.backend.energeek.cl/bkp/egretroweb/tracks-v1a1/mono.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1 group-title="INFANTILES", ENERGEEK FAN
@@ -899,7 +899,7 @@ http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/57485.m3u8
 #EXTINF:-1 group-title="DEPORTES", DAZN MOTO GP
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/70905.m3u8
 #EXTINF:-1 group-title="DEPORTES", DAZN 1
-http://45.134.141.161:2200/ARG/DAZN_1_HD/index.m3u8
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5589.m3u8
 #EXTINF:-1 group-title="DEPORTES", DAZN 2
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5590.m3u8
 #EXTINF:-1 group-title="DEPORTES", DAZN 3
@@ -929,7 +929,7 @@ http://38.134.250.110:8000/play/a017/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", ESPN 7
 http:\\38.190.100.202:8000\play\a05o\index.m3u8
 #EXTINF:-1 group-title="DEPORTES", ESPN PREMIUM
-http://38.210.3.64:8090/play/a0ke/index.m3u8
+http://181.209.38.115:8000/play/a00f/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", FOX SPORTS 1 ARGENTINA
 http:\\38.190.100.202:8000\play\a06n\index.m3u8
 #EXTINF:-1 group-title="DEPORTES", FOX SPORTS 2 ARGENTINA
@@ -941,7 +941,7 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", FIFA +
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 group-title="DEPORTES", FUTV
-http:\\190.83.15.112:8000\play\a0bj\index.m3u8
+http://45.228.234.62:8000/play/a05z/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", TD+
 https://velive.lat/live/Nexp328737/29971731/108936.m3u8
 #EXTINF:-1 group-title="DEPORTES", TD+ 2
@@ -949,9 +949,9 @@ https://velive.lat/live/Nexp328737/29971731/103794.m3u8
 #EXTINF:-1 group-title="DEPORTES", FOX COSTA RICA
 http://186.33.0.57:8000/play/a065/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", FOX GUATEMALA
-http://190.61.101.11:7050/play/a0a4/index.m3u8
+http://45.5.118.152:8000/play/a0dg/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", FOX EL SALVADOR
-http://190.61.101.11:7050/play/a0a9/index.m3u8
+http://186.33.0.57:8000/play/a069/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", TIGO SPORTS PARAGUAY (SOLO EVENTOS)
 http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="DEPORTES", CLARO SPORTS
@@ -967,15 +967,15 @@ http://velive.lat:8080/b3NCTGtRc0ZvbHdmUGFaMXcrTlUzUUJCeFdRS2VJK04xYitrbmU0aXBqc
 #EXTINF:-1 group-title="DEPORTES", NBA TV 
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", TNT SPORTS PREMIUM
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+http://181.209.38.115:8000/play/a00j/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", TNT SPORTS PREMIUM CHILE
 http://190.83.15.112:8000/play/a0ex/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", TYC SPORTS 
-http://190.83.15.112:8000/play/a0ec/index.m3u8
+http:\\177.53.153.207:8000\play\a005\index.m3u8
 #EXTINF:-1 group-title="DEPORTES", WIN SPORTS
 http:\\181.78.8.199:8000\play\a0cc\index.m3u8
 #EXTINF:-1 group-title="DEPORTES", WIN SPORTS +
-http://152.231.29.139:8000/play/a0je/index.m3u8
+http://181.174.228.40:8000/play/a0gk/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", ESPN COLOMBIA
 http://38.134.250.110:8000/play/a00q/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", BIG TEN NETWORK 
@@ -995,11 +995,11 @@ https://nhl-firetv.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="DEPORTES", TENNIS CHANNEL
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 #EXTINF:-1 group-title="DEPORTES", TUDN USA
-http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\24226fe2f64111d9\index.m3u8
+http://200.115.120.1:8000/play/ca039/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", WWE NETWORK
 https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="DEPORTES", YES NETWORK
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/yes_network/index.m3u8
 #EXTINF:-1 group-title="DEPORTES", AYM SPORTS
 https://aym-as.otteravision.com/aym/as/as_720p_high.m3u8
 #EXTINF:-1 group-title="DEPORTES", ITV DEPORTES
